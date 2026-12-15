@@ -32,7 +32,7 @@
     "debug": "^4.1.1",
     "is-charging": "^2.0.0",
     "request": "^2.88.0",
-    "systeminformation": "^5.3.4"
+    "systeminformation": "^6.0.0"
   },
   "devDependencies": {
     "eslint": "^10.0.0",
